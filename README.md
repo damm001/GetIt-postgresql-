@@ -44,7 +44,7 @@ INSERT INTO roles (role_name) VALUES ('customer'), ('admin');
 ```
 
 ## Author
-James Stephen
+Damm001
 
 ## License
 MIT
